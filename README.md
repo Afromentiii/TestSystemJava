@@ -20,6 +20,7 @@ Poniżej znajduje się krótka animacja przedstawiająca przebieg rozwiązywania
 </p>
 
 ## 📖 Opis i schemat struktury logicznej aplikacji.
+https://youtu.be/JTc3Lw8hez4
 ![Opis alternatywny](assets/sekwencje_logika_testu.png)
 Przeprowadzenie testu polega na tym, że:
 - Klient po zalogowaniu wybiera opcje rozpoczęcia testu.
