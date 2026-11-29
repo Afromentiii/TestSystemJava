@@ -11,6 +11,7 @@ Celem projektu jest przygotowanie rozwiązania umożliwiającego zdalne przeprow
 ## 🖼️ Prezentacja działania aplikacji
 Poniżej znajduje się krótka animacja przedstawiająca przebieg rozwiązywania testu, a także statyczny rzut na tabelę z ostatecznymi wynikami.
 
+https://youtu.be/JTc3Lw8hez4
 <p align="center">
   <img src="assets/0722.gif" alt="Prezentacja działania - GIF" width="75%">
 </p>
@@ -20,7 +21,6 @@ Poniżej znajduje się krótka animacja przedstawiająca przebieg rozwiązywania
 </p>
 
 ## 📖 Opis i schemat struktury logicznej aplikacji.
-https://youtu.be/JTc3Lw8hez4
 ![Opis alternatywny](assets/sekwencje_logika_testu.png)
 Przeprowadzenie testu polega na tym, że:
 - Klient po zalogowaniu wybiera opcje rozpoczęcia testu.
